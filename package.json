@@ -1,0 +1,23 @@
+{
+  "name": "wp-updater",
+  "version": "1.0.0",
+  "description": "Automated WordPress core, plugin, and theme updater across multiple sites using Playwright.",
+  "main": "updater.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node updater.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "wordpress",
+    "updater",
+    "playwright",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "playwright": "^1.61.1"
+  }
+}
